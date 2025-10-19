@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "store/authStore.js", "components/SafeScreen.js", "app/(publisher)/index.jsx", "app/(publisher)/settings.jsx", "app/(publisher)/create.jsx", "app/(subscriber)/index.jsx", "app/(subscriber)/settings.jsx", "app/(subscriber)/payment.jsx", "app/(user)/index.jsx", "app/(user)/settings.jsx", "app/(admin)/settings.jsx", "app/(admin)/index.jsx", "app/(admin)/managenews.jsx", "app/(admin)/manage.jsx"  ]
 }
